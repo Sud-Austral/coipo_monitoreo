@@ -38,7 +38,7 @@ servidor, un nombre DNS, un vhost en el proxy y pasar el smoke test de `/health`
 dependencias externas, dos de ellas en los sistemas rotos. Este script no tiene ninguna:
 corre hoy.
 
-Tampoco usa el PostgreSQL compartido de `172.31.2.40`, por el mismo motivo: el monitoreo
+Tampoco usa el PostgreSQL compartido de `172.31.2.44`, por el mismo motivo: el monitoreo
 no debe depender de infraestructura compartida que podría ser justamente lo caído. El
 historial va en SQLite local.
 

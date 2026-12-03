@@ -1,6 +1,6 @@
 """Historial en SQLite.
 
-Por que SQLite y no el PostgreSQL compartido de 172.31.2.40: el monitoreo no puede
+Por que SQLite y no el PostgreSQL compartido de 172.31.2.44: el monitoreo no puede
 depender de infraestructura compartida que podria ser justamente lo que esta caido.
 Un archivo local no tiene red de por medio, se copia con 'cp' y se consulta con
 'sqlite3' sin instalar nada.

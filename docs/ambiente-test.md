@@ -72,7 +72,7 @@ ls -l "$APP/.env"
 ```
 
 No hay variables de base de datos y eso es correcto: este servicio no usa el PostgreSQL
-de 172.31.2.40. La plantilla completa está en [../deploy/env-uat.ejemplo](../deploy/env-uat.ejemplo).
+de 172.31.2.44. La plantilla completa está en [../deploy/env-uat.ejemplo](../deploy/env-uat.ejemplo).
 
 ## Paso 3 · Comprobar el alcance de red desde vm3
 

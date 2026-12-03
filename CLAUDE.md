@@ -34,7 +34,7 @@ No hay linter configurado.
 - Probar antes de cambiar alertas: el comportamiento por ronda está fijado en `tests/test_alertas.py` y en `demo`.
 
 ## Qué no tocar / reglas
-- No hacer que el monitoreo dependa de infraestructura compartida (PostgreSQL de `172.31.2.40`, el mismo proxy): por eso el historial es SQLite local.
+- No hacer que el monitoreo dependa de infraestructura compartida (PostgreSQL de `172.31.2.44`, el mismo proxy): por eso el historial es SQLite local.
 - `eventos` (cambios de estado) no se purga nunca; `chequeos` se purga a los 90 días.
 - Secretos SMTP/webhook sólo en el `.env` del servidor (`.env.ejemplo` trae los nombres: `SMTP_*`, `ALERTA_DE`, `ALERTA_PARA`, `WEBHOOK_URL`). `datos/` está ignorado por git.
 - No instalar en `/opt/apps/` (lo administra el pipeline Docker); el modo script va en `/opt/coipo_monitoreo`.

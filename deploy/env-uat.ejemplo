@@ -32,5 +32,5 @@ ALERTA_PARA=
 WEBHOOK_URL=
 
 # NO hay variables de base de datos: el historial va en SQLite dentro del volumen
-# 'coipo_monitoreo_datos'. Este servicio no usa el PostgreSQL de 172.31.2.40, asi que
+# 'coipo_monitoreo_datos'. Este servicio no usa el PostgreSQL de 172.31.2.44, asi que
 # no hay que crear rol ni base (paso 1 de la guia 05 no aplica).
